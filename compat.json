@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "models": [
     {
       "provider": "groq",
@@ -60,7 +60,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.3,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -70,7 +70,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.3,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -84,7 +84,7 @@
         }
       },
       "usd_per_hour": 0.258,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -98,7 +98,7 @@
         }
       },
       "usd_per_hour": 0.22,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -112,7 +112,7 @@
         }
       },
       "usd_per_hour": 0.22,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -122,7 +122,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.36,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -132,7 +132,17 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.36,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
+    },
+    {
+      "provider": "openrouter",
+      "id": "fish-audio/transcribe-2-pro:free",
+      "status": "compatible",
+      "words": true,
+      "fine_segments": false,
+      "diarization": null,
+      "usd_per_hour": 0.0,
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -142,7 +152,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.96,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -162,7 +172,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.18,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -182,7 +192,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.06,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -192,7 +202,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.18,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -202,7 +212,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.21,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -212,7 +222,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.18,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -222,7 +232,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.24,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -232,7 +242,7 @@
       "fine_segments": true,
       "diarization": null,
       "usd_per_hour": 0.06,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -242,7 +252,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.01197,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -252,17 +262,17 @@
       "fine_segments": true,
       "diarization": null,
       "usd_per_hour": 0.059985,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
       "id": "nvidia/parakeet-tdt-0.6b-v3",
       "status": "compatible",
       "words": true,
-      "fine_segments": false,
+      "fine_segments": true,
       "diarization": null,
       "usd_per_hour": 0.06,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -292,7 +302,7 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.27,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -302,7 +312,7 @@
       "fine_segments": true,
       "diarization": null,
       "usd_per_hour": 0.36,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -312,7 +322,7 @@
       "fine_segments": true,
       "diarization": null,
       "usd_per_hour": 0.027,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -322,7 +332,7 @@
       "fine_segments": true,
       "diarization": null,
       "usd_per_hour": 0.011988,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -332,17 +342,17 @@
       "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.011988,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
       "id": "qwen/qwen3-asr-1.7b",
       "status": "compatible",
       "words": true,
-      "fine_segments": true,
+      "fine_segments": false,
       "diarization": null,
       "usd_per_hour": 0.027,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "provider": "openrouter",
@@ -356,7 +366,7 @@
         }
       },
       "usd_per_hour": 0.1,
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     }
   ]
 }
